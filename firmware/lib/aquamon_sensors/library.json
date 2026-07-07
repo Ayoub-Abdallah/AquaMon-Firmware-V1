@@ -1,0 +1,9 @@
+{
+  "name": "aquamon_sensors",
+  "version": "0.1.0",
+  "description": "AquaMon portable level-sensor drivers: JSN-SR04T ultrasonic (<6m) and 80GHz FMCW radar (4-20mA + RS485 Modbus, >6m). Same code on ESP32/ESP8266/AVR.",
+  "keywords": "iot, water, level, ultrasonic, radar, modbus, 4-20ma",
+  "frameworks": "arduino",
+  "platforms": "*",
+  "license": "UNLICENSED"
+}
